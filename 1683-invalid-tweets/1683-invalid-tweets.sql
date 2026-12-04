@@ -1,4 +1,4 @@
-# Write your MySQL query statement below
-SELECT tweet_id
-FROM Tweets
-WHERE length(content) > 15
+-- Write your PostgreSQL query statement below
+select tweet_id
+from Tweets
+where length(content)>15
